@@ -18,7 +18,7 @@ class MonitorService : Service() {
         val nm = getSystemService(NOTIFICATION_SERVICE) as NotificationManager
         nm.createNotificationChannel(NotificationChannel("monitor", "Vigilancia", NotificationManager.IMPORTANCE_MIN))
         val n = Notification.Builder(this, "monitor")
-            .setSmallIcon(android.R.drawable.ic_dialog_map)
+            .setSmallIcon(R.drawable.ic_stat_parking)
             .setContentTitle("Parking activo")
             .setContentText("Esperando desconexión de ${Store.deviceName(this)}")
             .setOngoing(true).build()

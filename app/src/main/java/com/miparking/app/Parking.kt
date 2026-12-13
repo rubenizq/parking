@@ -49,7 +49,7 @@ object Parking {
         else Intent(c, MainActivity::class.java)
         val pi = PendingIntent.getActivity(c, 0, intent, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
         val n = Notification.Builder(c, CH)
-            .setSmallIcon(android.R.drawable.ic_dialog_map)
+            .setSmallIcon(R.drawable.ic_stat_parking)
             .setContentTitle(title).setContentText(text)
             .setContentIntent(pi).setAutoCancel(true).build()
         try { nm.notify(2, n) } catch (_: Exception) {}
